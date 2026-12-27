@@ -57,20 +57,20 @@ Software Engineer with **3+ years of freelance and contract experience** designi
 
 ## Selected Technical Projects
 
-### AI Evaluation & Benchmarking Framework
-`Python` `FastAPI` `Pytest` `Docker`
-- Repeatable evaluation workflow assessing AI-generated responses against reference answers, test suites, and configurable scoring criteria.
-- Automated checks for output structure, code execution results, and regression cases with structured error-analysis reports.
+### [AI Evaluation & Benchmarking Framework](https://github.com/shreshsakhare23/ai-eval-benchmark-framework)
+`Python` `FastAPI` `Pytest` `SQLite` `Docker` `GitHub Actions`
+- Repeatable evaluation workflow assessing AI-generated responses against reference answers, JSON schemas, keyword rubrics, and executable Python assertions.
+- Automated regression diffing between baseline and candidate runs, SQLite run persistence, Markdown error-analysis reports, REST API, and CLI runner.
 
-### RAG-Based Knowledge Assistant
-`Python` `LangChain` `FAISS` `FastAPI`
-- End-to-end document ingestion, chunking, embedding generation, and semantic retrieval pipeline for source-grounded Q&A.
-- REST API endpoints with citation-grounded responses and explicit fallback handling when retrieved context is insufficient.
+### [RAG-Based Knowledge Assistant](https://github.com/shreshsakhare23/rag-knowledge-assistant)
+`Python` `LangChain` `FAISS` `FastAPI` `Pytest` `Docker`
+- End-to-end document ingestion, `RecursiveCharacterTextSplitter` chunking, vector embedding, and FAISS cosine-similarity retrieval for source-grounded Q&A.
+- REST API endpoints with inline chunk citations and explicit insufficient-context fallback when retrieval confidence falls below threshold.
 
-### Full-Stack Workflow Analytics Dashboard
-`Next.js` `React` `PostgreSQL`
-- Database-backed dashboard to manage records, filter activity, and visualize workflow metrics.
-- Reusable UI components, server-side validation, and pagination built for maintainable workflows.
+### [Full-Stack Workflow Analytics Dashboard](https://github.com/shreshsakhare23/workflow-analytics-dashboard)
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Zod` `PostgreSQL` `Vitest`
+- Database-backed dashboard to manage records, filter activity, paginate results, and visualize workflow metrics through validated REST APIs.
+- Parameterized PostgreSQL repository with Docker Compose setup, reusable React UI components, and instant in-memory demo mode.
 
 ---
 
